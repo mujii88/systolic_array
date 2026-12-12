@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+sim_build/
+results.xml
+*.vvp
+*.vcd
+*.fst
